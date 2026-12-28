@@ -1,4 +1,4 @@
-# Motsamai Guest Lodge — Website Template
+# Motsamai Guest Lodge
 
 A complete, responsive, performance-focused website template for **Motsamai Guest Lodge**, Malindela, Bulawayo — *Home of the Traveller*.
 
@@ -36,8 +36,8 @@ motsamai-guest-lodge/
    │                         Reveal, PageHero, MapEmbed, DraftBadge, BrandIcons
    ├─ hooks/                 useScrolled, usePageMeta
    └─ lib/                   icons, content, whatsapp, submit
-```
-
+   
+   ```
  Research notes
 
 Address and the general nature of the lodge (guest accommodation in Malindela, Bulawayo) come from public travel listings; those listings were **not** treated as verified for facilities, prices or room types, so none are stated as fact in the template. Please verify everything with the lodge.
